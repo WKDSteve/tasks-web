@@ -1,3 +1,4 @@
 *.html -text
 SHA256SUMS -text
 *.cmd text eol=crlf
+tasks.html control-chars
