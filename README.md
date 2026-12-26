@@ -18,8 +18,8 @@ in tasks.nvim (the same document serves the editor, the desktop app and the phon
 
 ## Now: the probe
 
-`probe.html` checks whether this works on a machine at all, before the real page is built. It reads nothing but
-the folder you pick.
+`probe.html` checks whether this works on a machine at all, before you use the real page (`tasks.html`, below). It
+reads nothing but the folder you pick.
 
 ```
 git clone https://github.com/WKDSteve/tasks-web.git
